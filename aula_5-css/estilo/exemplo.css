@@ -1,0 +1,87 @@
+*{ /*seletor para o todo*/
+    background-color: antiquewhite;
+}
+
+img{/*Seletor de img*/
+    height:100px;
+    width:100px;
+}
+
+h1,h2,h3{/*Seletor de grupo ou seletor agrupado*/
+    color:coral;
+    text-decoration: overline;
+    text-align: center;
+}
+
+p strong{
+    color:cyan;
+    font: size 48pt;
+    font-family: 'Arial';
+}
+
+p em{
+    color:blueviolet;
+    font-size: 23pt;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+
+p mark{
+    background-color: darkmagenta;
+    color:black
+}
+
+p.teste{/*classe vinculada a um elemento*/
+    background-color: white;
+    color:black;
+    font-size: 16pt;
+
+}
+
+.generica{
+    background-color: black;
+    color: azure;
+    font-size:70pt;
+}
+
+#paragrafo{/*seletor de ID*/
+    color:brown;
+    font-family: 'Times New Roman';
+    font-size: medium;
+}
+
+#t4{
+    font-size: 24pt;
+}
+
+nav a{
+    color:white;
+    font-size:16pt;
+    padding: 20px;
+    margin:50px;
+}
+
+nav{
+    background-color: cadetblue;
+    padding: 100px;
+    border: dashed 1px black;
+    margin:50px;
+}
+
+header{
+    background-color: azure;
+    padding:50px;
+    border: solid black 5px;
+    margin:0;
+}
+
+#main{
+    background-color: firebrick;
+    padding: 100px;
+    border:double black 3px;
+    margin: 10px;
+}
+
+footer{
+    padding:50px 100px 25px 200px;
+    background-color:brown ;
+}
